@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>QAOA Relay Path Selection — Abdul-Manan Zakari Adams</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="site-title"><a href="index.html">Abdul-Manan Zakari Adams</a></div>
+    <div class="site-subtitle">PhD Student, Electrical and Computer Engineering, University of North Dakota</div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" class="active">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="misc.html">Misc</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <a href="research.html" class="back-link">&larr; Back to research</a>
+
+  <h1>QAOA-Based Multi-Hop Relay Path Selection Using Average Fade Duration</h1>
+
+  <div class="proj-status">
+    <span class="badge">Under review</span> IEEE CARS 2026 &middot; with A. Abdelhadi
+  </div>
+
+  <h2>Motivation</h2>
+  <p>
+    Cooperative multi-hop relaying extends coverage in 6G networks, and the choice of relay path
+    directly affects end-to-end reliability. Conventional approaches use signal-to-noise ratio as
+    the link quality metric, solved with a greedy or exhaustive search. SNR reflects average
+    channel strength but says nothing about how long fade events last, and fade duration is what
+    drives burst errors in delay-sensitive traffic.
+  </p>
+
+  <h2>Approach</h2>
+  <p>
+    This project replaces SNR with average fade duration (AFD) as the edge metric, then solves
+    the resulting combinatorial problem with a quantum approximate optimization algorithm (QAOA).
+    The relay path selection problem is cast as a quadratic unconstrained binary optimization
+    (QUBO) and mapped onto a depth-two QAOA circuit over an eight-qubit, two-tier
+    decode-and-forward relay network.
+  </p>
+
+  <div class="figure">
+    <div class="figure-placeholder">Figure 1 &mdash; add relay network topology diagram (topology.png)</div>
+    <div class="figure-caption"><span class="figlabel">Fig. 1.</span> Two-tier decode-and-forward relay network used in the study.</div>
+  </div>
+
+  <h2>Results</h2>
+  <p>
+    QAOA with AFD closely tracks the optimum found by exhaustive search, and reduces total path
+    AFD by up to 37 percent compared to conventional SNR-based selection. The central finding is
+    that the choice of metric matters more than the solver: the right metric paired with a
+    near-optimal solver outperforms the wrong metric paired with an optimal one.
+  </p>
+
+  <div class="figure">
+    <div class="figure-placeholder">Figure 2 &mdash; add AFD comparison plot (afd-comparison.png)</div>
+    <div class="figure-caption"><span class="figlabel">Fig. 2.</span> Total path AFD for QAOA with AFD, exhaustive search, and SNR-based selection.</div>
+  </div>
+
+  <div class="keywords">
+    <strong>Keywords:</strong> QAOA, quantum optimization, 6G networks, relay selection, average fade duration, QUBO
+  </div>
+
+  <div class="btn-row">
+    <a href="#" class="muted">Preprint (coming soon)</a>
+    <a href="#" class="muted">Code (add link)</a>
+    <a href="publications.html">Publications</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    Abdul-Manan Zakari Adams &middot; University of North Dakota &middot; updated 2026
+  </div>
+</footer>
+
+</body>
+</html>

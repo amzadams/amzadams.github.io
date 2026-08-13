@@ -1,86 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Publications — Abdul-Manan Zakari Adams</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Publications — Abdul-Manan Zakari Adams</title>
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">AMZ</a>
-      <ul class="nav-links">
+<header class="site-header">
+  <div class="header-inner">
+    <div class="site-title"><a href="index.html">Abdul-Manan Zakari Adams</a></div>
+    <div class="site-subtitle">PhD Student, Electrical and Computer Engineering, University of North Dakota</div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="publications.html" class="active">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
         <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="news.html">News</a></li>
         <li><a href="cv.html">CV</a></li>
-        <li><a href="misc.html" class="nav-misc">Misc</a></li>
+        <li><a href="misc.html">Misc</a></li>
       </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <h1>Publications</h1>
+
+  <h2>Journal articles</h2>
+
+  <div class="entry">
+    <div class="entry-title">RSMA-Enabled RIS-Assisted Integrated Sensing and Communication for 6G: A Comprehensive Survey</div>
+    <div class="entry-authors">A.-M. Zakari Adams and A. Abdelhadi</div>
+    <div class="entry-meta">IEEE Access, vol. 14, pp. 38392&ndash;38420, 2026</div>
+    <div class="entry-links">
+      <a href="https://ieeexplore.ieee.org/abstract/document/11426895" target="_blank" rel="noopener">IEEE Xplore</a>
+      <a href="proj-rsma.html">details</a>
     </div>
-  </nav>
+  </div>
 
-  <main>
+  <h2>Conference papers (under submission)</h2>
 
-    <div class="page-header">
-      <a href="index.html" class="back-link">← Home</a>
-      <h1>Publications</h1>
-      <p>Journal articles, conference papers, and works under submission.</p>
+  <div class="entry">
+    <div class="entry-title">QAOA-Based Multi-Hop Relay Path Selection Using Average Fade Duration</div>
+    <div class="entry-authors">A.-M. Zakari Adams and A. Abdelhadi</div>
+    <div class="entry-meta">IEEE CARS 2026, under review</div>
+    <div class="entry-links">
+      <a href="proj-qaoa.html">details</a>
     </div>
+  </div>
 
-    <section style="margin-bottom: 3rem;">
-      <h2 class="section-label">Journal articles</h2>
-
-      <div class="pub-entry">
-        <div class="pub-venue">IEEE Access &mdash; vol. 14, pp. 38392–38420, 2026</div>
-        <h3>RSMA-Enabled RIS-Assisted Integrated Sensing and Communication for 6G: A Comprehensive Survey</h3>
-        <p class="pub-authors"><strong>A.-M. Zakari Adams</strong> and A. Abdelhadi</p>
-        <div class="pub-links">
-          <a href="https://ieeexplore.ieee.org/abstract/document/11426895" target="_blank" rel="noopener">IEEE Xplore ↗</a>
-          <a href="research.html#rsma">Details</a>
-        </div>
-      </div>
-    </section>
-
-    <section style="margin-bottom: 3rem;">
-      <h2 class="section-label">Conference papers &mdash; under submission</h2>
-
-      <div class="pub-entry">
-        <div class="pub-venue">IEEE CARS 2026 &mdash; under review</div>
-        <h3>QAOA-Based Multi-Hop Relay Path Selection Using Fade Duration</h3>
-        <p class="pub-authors"><strong>A.-M. Zakari Adams</strong> and A. Abdelhadi</p>
-        <div class="pub-links">
-          <a href="research.html#qaoa">Details</a>
-        </div>
-      </div>
-
-      <div class="pub-entry">
-        <div class="pub-venue">IEEE CARS 2026 &mdash; under review</div>
-        <h3>Password Recovery Using Partitioned Grover's Algorithm</h3>
-        <p class="pub-authors"><strong>A.-M. Zakari Adams</strong> and A. Abdelhadi</p>
-        <div class="pub-links">
-          <a href="research.html#grover">Details</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="footer-inner">
-      <span>Abdul-Manan Zakari Adams &copy; 2026</span>
-      <div class="footer-links">
-        <a href="https://github.com/amzadams" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://ieeexplore.ieee.org/abstract/document/11426895" target="_blank" rel="noopener">IEEE Xplore</a>
-      </div>
+  <div class="entry">
+    <div class="entry-title">Password Recovery Using Partitioned Grover's Algorithm</div>
+    <div class="entry-authors">A.-M. Zakari Adams and A. Abdelhadi</div>
+    <div class="entry-meta">IEEE CARS 2026, under review</div>
+    <div class="entry-links">
+      <a href="proj-grover.html">details</a>
     </div>
-  </footer>
+  </div>
 
-  <script src="main.js"></script>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    Abdul-Manan Zakari Adams &middot; University of North Dakota &middot; updated 2026
+  </div>
+</footer>
+
 </body>
 </html>
