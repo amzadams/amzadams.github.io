@@ -3,26 +3,27 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CV — Abdul-Manan Zakari Adams</title>
+<title>CV | Abdul-Manan Zakari Adams</title>
+<meta name="description" content="Abdul-Manan Zakari Adams, PhD student in Electrical Engineering at the University of North Dakota. Research in 6G physical-layer design, RIS, ISAC, RSMA, software-defined radio, and quantum optimization." />
 <link rel="stylesheet" href="style.css" />
+<script src="site.js"></script>
 </head>
 <body>
+<div class="draft-banner">Draft view: yellow boxes are visible only to you. Add ?nodrafts to the URL to turn this off.</div>
 
 <header class="site-header">
-  <div class="header-inner">
+  <div class="wrap">
     <div class="site-title"><a href="index.html">Abdul-Manan Zakari Adams</a></div>
-    <div class="site-subtitle">PhD Student, Electrical and Computer Engineering, University of North Dakota</div>
+    <div class="site-subtitle">Ph.D. Student, Electrical Engineering, University of North Dakota</div>
     <nav class="site-nav">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="publications.html">Publications</a></li>
-        <li><a href="talks.html">Talks</a></li>
         <li><a href="teaching.html">Teaching</a></li>
         <li><a href="notes.html">Notes</a></li>
         <li><a href="news.html">News</a></li>
         <li><a href="cv.html" class="active">CV</a></li>
-        <li><a href="misc.html">Misc</a></li>
       </ul>
     </nav>
   </div>
@@ -31,56 +32,83 @@
 <main>
 
   <h1>Curriculum Vitae</h1>
-
-  <p class="small"><a href="cv.pdf">Download PDF</a></p>
+  <p class="small"><a href="Adams_CV.pdf">Download CV (PDF)</a></p>
 
   <h2>Education</h2>
-  <p>
-    <strong>PhD, Electrical and Computer Engineering</strong>, University of North Dakota, 2023&ndash;present.
-    Advisor: Dr. Ahmed Abdelhadi. Focus: quantum computing applications in wireless networks.
-  </p>
-  <p>
-    <strong>BSc, Electrical and Computer Engineering</strong><br>
-    <!-- Add institution and year here -->
-  </p>
+  <div class="cv-row"><div class="cv-when">2026 to present</div><div class="cv-what">
+    <strong>Ph.D., Electrical Engineering</strong>, University of North Dakota, Grand Forks, ND<br>
+    <span class="small muted">Advisor: Dr. Ahmed Abdelhadi</span>
+  </div></div>
+  <div class="cv-row"><div class="cv-when">2022 to 2024</div><div class="cv-what">
+    <strong>M.S., Electronic Engineering (Wireless Communications)</strong>, Hanbat National University, Daejeon, South Korea
+  </div></div>
+  <div class="cv-row"><div class="cv-when">2016 to 2020</div><div class="cv-what">
+    <strong>B.Sc., Electrical/Electronic Engineering</strong>, Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana<br>
+    <span class="small muted">Thesis: Challenges and Opportunities in Producing System-on-Chip in Ghana</span>
+  </div></div>
 
-  <h2>Research experience</h2>
-  <p>
-    <strong>Graduate Research Assistant</strong>, University of North Dakota, 2023&ndash;present.
-    Quantum computing implementations in Qiskit, QAOA for network optimization, noise modeling
-    with qiskit-aer, wireless channel analysis, and 6G systems research.
-  </p>
+  <h2>Experience</h2>
+  <div class="cv-row"><div class="cv-when">2026 to present</div><div class="cv-what">
+    <strong>Graduate Research and Teaching Assistant</strong>, University of North Dakota<br>
+    <span class="small">Research in next-generation wireless communications: RIS, ISAC, physical layer security, quantum algorithms for wireless networks (Grover's algorithm, QAOA), and silicon photonics. Sole TA for EE 314L (MATLAB, 14 labs); grader for EE 111 (113 students); TA for Embedded Systems; weekly office hours.</span>
+  </div></div>
+  <div class="cv-row"><div class="cv-when">2022 to 2024</div><div class="cv-what">
+    <strong>Graduate Research Assistant</strong>, Hanbat National University<br>
+    <span class="small">Research in next-generation wireless communications, deep learning-based communication design, and secure IoT networks. Analyzed RSMA in full-duplex massive MIMO and showed higher spectral efficiency than SDMA. Taught and supported lab courses in OFDM, advanced wireless communications, and convex optimization.</span>
+  </div></div>
+  <div class="cv-row"><div class="cv-when">2020 to 2022</div><div class="cv-what">
+    <strong>Network Engineer / IT Assistant</strong>, KNUST Faculty of Natural Resources<br>
+    <span class="small">Installed, configured, and maintained routers, switches, proxy and DNS servers; procured network equipment and resolved network faults; supported computer systems and provided end-user training across departments.</span>
+  </div></div>
+  <div class="cv-row"><div class="cv-when">Summer 2019</div><div class="cv-what">
+    <strong>Engineering Intern</strong>, Premium Technologies (AGA), Obuasi, Ghana<br>
+    <span class="small">Monitored power failures, communication lines, and network performance; optical power measurement and network speed testing; underground duct cable laying and fiber optic splicing.</span>
+  </div></div>
 
-  <h2>Publications</h2>
-  <ul class="plain-list">
-    <li>
-      RSMA-Enabled RIS-Assisted Integrated Sensing and Communication for 6G: A Comprehensive Survey,
-      IEEE Access, vol. 14, pp. 38392&ndash;38420, 2026.
-      <a href="https://ieeexplore.ieee.org/abstract/document/11426895" target="_blank" rel="noopener">[IEEE Xplore]</a>
-    </li>
-    <li>QAOA-Based Multi-Hop Relay Path Selection Using Average Fade Duration, IEEE CARS 2026, under review.</li>
-    <li>Password Recovery Using Partitioned Grover's Algorithm, IEEE CARS 2026, under review.</li>
+  <h2>Research projects</h2>
+  <ul class="plain">
+    <li><a href="proj-sdr.html">Jamming-resilient V2V platoon communication on software-defined radio</a>, 2025 to present</li>
+    <li><a href="proj-quantum-ris.html">Quantum optimization for RIS-assisted RSMA systems</a>, 2026 to present</li>
+    <li><a href="proj-photonics.html">Silicon photonic true-time-delay beamformer for mmWave arrays</a>, 2026</li>
   </ul>
+  <p class="small">Full list on the <a href="research.html">Research</a> page. Papers on the <a href="publications.html">Publications</a> page.</p>
+
+  <h2>Research interests</h2>
+  <p class="small">RIS, ISAC, RSMA, quantum communications, quantum cryptography, physical layer security, full-duplex massive MIMO, deep learning for communications, secure IoT networks, 6G wireless systems.</p>
 
   <h2>Technical skills</h2>
-  <p><strong>Quantum:</strong> Qiskit 2.3.1, qiskit-aer 0.17.2, quantum circuit design, QUBO formulation, QAOA, Grover's algorithm, noise modeling</p>
-  <p><strong>Programming:</strong> Python, MATLAB, LaTeX, NumPy, SciPy, Matplotlib</p>
-  <p><strong>Wireless:</strong> channel modeling, fade analysis, relay networks, RIS simulation, RSMA, ISAC systems</p>
+  <div class="cv-row"><div class="cv-when">Programming</div><div class="cv-what">Python, MATLAB, C++, LaTeX, Android (Java)</div></div>
+  <div class="cv-row"><div class="cv-when">Wireless / PHY</div><div class="cv-what">ISAC, RIS, RSMA, massive MIMO, full duplex, OFDM, physical layer security</div></div>
+  <div class="cv-row"><div class="cv-when">Optimization / ML</div><div class="cv-what">Machine learning, deep learning (TensorFlow, PyTorch), convex optimization, QAOA, Grover's algorithm</div></div>
+  <div class="cv-row"><div class="cv-when">Quantum</div><div class="cv-what">Qiskit, Qiskit Aer</div></div>
+  <div class="cv-row"><div class="cv-when">Prototyping</div><div class="cv-what">GNU Radio, USRP B210, Raspberry Pi 5, Lumerical (MODE, EME, INTERCONNECT), KLayout</div></div>
+  <div class="cv-row"><div class="cv-when">Networking</div><div class="cv-what">Router and switch configuration, DNS, fiber optic systems</div></div>
 
-  <h2>Teaching</h2>
-  <p>
-    <strong>Graduate Teaching Assistant</strong>, University of North Dakota, 2023&ndash;present.
-    ECE 321 Signals and Systems, ECE 461 Introduction to Communications.
-  </p>
+  <h2>Awards</h2>
+  <ul class="plain">
+    <li>Finalist (1 of 8 teams), AFRL SDR University Challenge, 2025 to 2026</li>
+    <li>KNUST College of Engineering Excellent Student Award, 2017, 2018, 2019</li>
+  </ul>
 
-  <h2>Awards and funding</h2>
-  <p class="muted"><!-- Add awards, fellowships, and travel grants here --></p>
+  <h2>Leadership and service</h2>
+  <ul class="plain">
+    <li>Trainer, Google Workspace training for KNUST administrative staff, June 2022</li>
+    <li>Deputy Chairman, Educational Committee, Ghana Muslims Students Association, KNUST, 2019 to 2020</li>
+    <li>Vice President, Association of Muslims Students in Engineering, KNUST, 2018 to 2019</li>
+    <li>Trainer, Microsoft Office training, Women in Technology, Kumasi, April 2019</li>
+  </ul>
+
+  <h2>Training</h2>
+  <ul class="plain">
+    <li>Java and Android Training Bootcamp (1 month), Wapmass Ghana</li>
+    <li>10th Leadership and Entrepreneurship Training Workshop, Ghana Muslims Students Association</li>
+  </ul>
 
 </main>
 
 <footer class="site-footer">
-  <div class="footer-inner">
-    Abdul-Manan Zakari Adams &middot; University of North Dakota &middot; updated 2026
+  <div class="wrap">
+    Abdul-Manan Zakari Adams &middot; University of North Dakota &middot; Last updated December 2026
   </div>
 </footer>
 
