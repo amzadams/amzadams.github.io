@@ -120,22 +120,6 @@ ul.news .d { flex: 0 0 96px; font-family: Arial, Helvetica, sans-serif; font-siz
 .cv-what { flex: 1 1 auto; }
 @media (max-width: 560px) { .cv-row { flex-direction: column; gap: 0; } .cv-when { flex: none; } }
 
-/* drafts: hidden from visitors, shown with ?drafts in the URL */
-
-.draft { display: none !important; }
-html.show-drafts .draft {
-  display: block !important;
-  border: 1px dashed #c08a00; background: #fff8e6; color: #7a5600;
-  font-family: Arial, Helvetica, sans-serif; font-size: 13px;
-  padding: 8px 12px; margin: 10px 0;
-}
-html.show-drafts li.draft, html.show-drafts span.draft { display: list-item !important; }
-html.show-drafts span.draft { display: inline !important; padding: 0 4px; }
-.draft-banner {
-  display: none; font-family: Arial, Helvetica, sans-serif; font-size: 12px;
-  background: #c08a00; color: #fff; text-align: center; padding: 4px;
-}
-html.show-drafts .draft-banner { display: block; }
 
 /* footer */
 
